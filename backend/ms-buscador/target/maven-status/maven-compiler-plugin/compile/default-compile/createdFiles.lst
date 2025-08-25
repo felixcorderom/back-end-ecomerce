@@ -1,0 +1,6 @@
+com\ecom\buscador\repo\ProductRepository.class
+com\ecom\buscador\service\ProductSpecifications.class
+com\ecom\buscador\model\Product.class
+com\ecom\buscador\service\ProductService.class
+com\ecom\buscador\BuscadorApplication.class
+com\ecom\buscador\web\ProductController.class
