@@ -1,0 +1,9 @@
+com\ecom\operador\OperadorApplication.class
+com\ecom\operador\client\BuscadorClient$ProductDTO.class
+com\ecom\operador\client\BuscadorClient.class
+com\ecom\operador\service\OrderService.class
+com\ecom\operador\web\OrderController.class
+com\ecom\operador\model\OrderItem.class
+com\ecom\operador\model\Order.class
+com\ecom\operador\repo\OrderRepository.class
+com\ecom\operador\service\OrderService$ItemRequest.class
